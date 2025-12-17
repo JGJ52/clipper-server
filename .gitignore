@@ -1,0 +1,7 @@
+.env
+clips.json
+node_modules/
+temp/
+uploads/
+.idea/
+package-lock.json
